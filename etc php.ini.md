@@ -11,4 +11,4 @@ Enable these libraries by removing the leading comment character in /etc/php.ini
     extension=zip.so
 
 Add zoneminder paths to open_basedir in /etc/php.ini
-    open_basedir=/srv/http/:/home/:/tmp/:/usr/share/pear/:/usr/share/webapps:/etc:/srv/http/zoneminder/:/var/cache/zoneminder/:/srv/zoneminder/socks
+    `open_basedir=/srv/http/:/home/:/tmp/:/usr/share/pear/:/usr/share/webapps:/etc:/srv/http/zoneminder/:/var/cache/zoneminder/:/srv/zoneminder/socks`
