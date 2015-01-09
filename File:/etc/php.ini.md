@@ -1,6 +1,8 @@
 Enable these libraries by removing the leading comment character in /etc/php.ini
 
-    extension=pdo_mysql.so # See http://php.net/manual/en/mysqlinfo.api.choosing.php
+    # See http://php.net/manual/en/mysqlinfo.api.choosing.php
+    extension=pdo_mysql.so
+
     extension=gd.so
     extension=gettext.so
     extension=mcrypt.so
