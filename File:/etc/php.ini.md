@@ -1,6 +1,6 @@
 Enable these libraries by removing the leading comment character in /etc/php.ini
 
-    # See http://php.net/manual/en/mysqlinfo.api.choosing.php
+    # Enable MariaDB. See http://php.net/manual/en/mysqlinfo.api.choosing.php
     extension=pdo_mysql.so
 
     extension=gd.so
